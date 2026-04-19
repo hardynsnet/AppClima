@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard del Clima</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Dashboard del Clima 🌦️</h1>
+      <p class="subtitulo">Consulta el clima de cualquier ciudad</p>
+      <div class="buscador">
+        <input type="text" id="inputCiudad" placeholder="Escribe tu ciudad" />
+        <button id="btnBuscar" onclick="buscarClima()">Buscar</button>
+      </div>
+       <div id="resultado" class="hidden">
+      <hr />
+      <div class="resultado-main">
+        <img src="" alt="icono clima" id="icono" />
+        <div>
+          <h2 id="nombreCiudad"></h2>
+          <span id="pais" class="pais"></span>
+          <p id="descripcion" class="descripcion"></p>
+        </div>
+      </div>
+
+      <div class="datos">
+        <div class="dato-card">
+          <span class="dato-label">Temperatura</span>
+          <span id="temperatura" class="dato-valor"></span>
+        </div>
+        <div class="dato-card">
+          <span class="dato-label">Sensación</span>
+          <span id="sensacion" class="dato-valor"></span>
+        </div>
+        <div class="dato-card">
+          <span class="dato-label">Humedad</span>
+          <span id="humedad" class="dato-valor"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="error" class="hidden">
+      <p>Ciudad no encontrada. Intenta de nuevo.</p>
+    </div>
+    </div>
+
+   
+
+    <script src="script.js"></script>
+  </body>
+</html>
